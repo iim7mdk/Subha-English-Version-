@@ -127,6 +127,17 @@ class _SubhaScreenState extends State<SubhaScreen> {
         backgroundColor: Colors.brown.shade900,
         foregroundColor: Colors.white,
       ),
+      // ======== زر التصفير ========
+      floatingActionButton: FloatingActionButton(
+        backgroundColor: Colors.brown.shade900,
+        onPressed: clear,
+        child: const Text(
+          "0",
+          style: TextStyle(fontSize: 22, color: Colors.white),
+        ),
+      ),
+      // floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
+
       body: SafeArea(
         child: Center(
         child: SingleChildScrollView(
@@ -213,18 +224,6 @@ class _SubhaScreenState extends State<SubhaScreen> {
 
                 const SizedBox(height: 10),
 
-                // ======== زر التصفير ========
-                floatingActionButton: FloatingActionButton(
-                  backgroundColor: Colors.brown.shade900,
-                  onPressed: clear,
-                  child: const Text(
-                    "0",
-                    style: TextStyle(fontSize: 22, color: Colors.white),
-                  ),
-                ),
-                floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
-
-
 
               ],
             ),
@@ -232,6 +231,7 @@ class _SubhaScreenState extends State<SubhaScreen> {
           ),
         ),
       ),
+
     );
   }
 }
